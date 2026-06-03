@@ -1,0 +1,26 @@
+{
+  "name": "cron-prompts",
+  "version": "1.0.0",
+  "description": "Zero-dependency cron scheduler that fires prompt tasks on a schedule",
+  "main": "lib/cron-parser.js",
+  "bin": {
+    "cron-prompts": "./bin/cron-prompts.js"
+  },
+  "scripts": {
+    "test": "node lib/cron-parser.js",
+    "start": "node bin/cron-prompts.js run"
+  },
+  "keywords": [
+    "cron",
+    "scheduler",
+    "prompt",
+    "llm",
+    "automation",
+    "zero-dependency"
+  ],
+  "author": "liuxiaobai8868",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

@@ -1,0 +1,16 @@
+[
+  {
+    "name": "hello-every-minute",
+    "schedule": "* * * * *",
+    "prompt": "Hello from cron-prompts! The time is now.",
+    "run": "echo {{prompt}}",
+    "enabled": true
+  },
+  {
+    "name": "daily-summary",
+    "schedule": "0 9 * * *",
+    "prompt": "Summarize what happened yesterday and list today's priorities.",
+    "run": "echo [PROMPT] {{prompt}}",
+    "enabled": false
+  }
+]
